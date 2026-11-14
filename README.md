@@ -1,0 +1,1 @@
+![Website Build](https://github.com/DAH5/StaticPHP-Website/actions/workflows/build-and-deploy.yml/badge.svg)
