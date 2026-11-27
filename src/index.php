@@ -2,7 +2,7 @@
 layout: src/_includes/layout-2025-09.php
 staticphp_nav_item: home
 javascript_urls:
-- /assets/javascripts/anti-email-harvesting.min.js
+- /assets/javascripts/anti-email-harvesting.--- StaticPHP.BuildID ---.min.js
 ---
 
 <section class="hero home">

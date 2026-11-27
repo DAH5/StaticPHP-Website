@@ -2,9 +2,9 @@
 page_title: Name Generator
 layout: src/_includes/layout-2025-09.php
 stylesheet_urls:
-- /assets/css/namegenerator.min.css
+- /assets/css/namegenerator.--- StaticPHP.BuildID ---.min.css
 javascript_urls:
-- /assets/javascripts/namegenerator.min.js
+- /assets/javascripts/namegenerator.--- StaticPHP.BuildID ---.min.js
 staticphp_nav_item: namegenerator
 ---
 

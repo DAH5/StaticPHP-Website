@@ -1,6 +1,9 @@
 ---
 stylesheet_urls:
-- /assets/css/staticphp-2025-09.min.css
+- /assets/css/staticphp-2025-09.--- StaticPHP.BuildID ---.min.css
+javascript_urls:
+- /assets/javascripts/w3-code-color.--- StaticPHP.BuildID ---.min.js
+- /assets/javascripts/code-color.--- StaticPHP.BuildID ---.min.js
 ---
 <!DOCTYPE html>
 <html lang="en">
