@@ -247,7 +247,7 @@ $configurable_options[ 'generate_htaccess_redirections' ] = true;
 
 	Defaults to an empty array.
 */
-$configurable_options[ 'apply_build_id_to_file_extensions' ] = array( ".css", ".js", ".png", ".svg" );
+$configurable_options[ 'apply_build_id_to_file_extensions' ] = array( ".css", ".js", ".png", ".svg", ".gif" );
 
 
 /*
