@@ -446,6 +446,24 @@ footer a:hover
     line-height: 1.7;
 }
 
+.doc main ul
+{
+    margin: 1rem;
+    padding: 0;
+}
+
+.doc main h1,
+.doc main h2,
+.doc main h3,
+.doc main h4,
+.doc main h5,
+.doc main h6
+{
+    margin: 0;
+    padding: 0;
+    margin-top: 2em;
+}
+
 pre
 {
     margin-left: -1rem;
