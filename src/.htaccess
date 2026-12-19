@@ -18,6 +18,9 @@ ErrorDocument 404 /404.html
 </IfModule>
 
 <IfModule mod_headers.c>
+	# Cache Everything in CDNs for 1 hour
+    Header set Cache-Control "public, max-age=0, s-maxage=3600, must-revalidate"
+    
     <FilesMatch "\.[0-9]{17}(\.min)?\.(css|js|png|svg)$">
 		# Cache Versioned Static Assets in CDNs for 7 days
         Header set Cache-Control "public, max-age=0, s-maxage=604800, must-revalidate"
